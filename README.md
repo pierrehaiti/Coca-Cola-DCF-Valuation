@@ -20,7 +20,7 @@ This independent financial modeling project aims to estimate the intrinsic value
 - Coca-Cola 2025 Form 10-K
 
 ## Project Status
-Work in progress — Historical financial analysis.
+Work in progress: Historical financial analysis.
 
 ## Author
 Pierre Stéphan — Corporate Finance Student, SKEMA Business School.
