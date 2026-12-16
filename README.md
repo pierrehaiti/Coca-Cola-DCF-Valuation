@@ -26,7 +26,7 @@ Work in progress: Historical financial analysis.
 
 ### Model Preview
 
-![Historical Income Statement](income_statement.png)
+![Historical Income Statement](income_statement.png.png)
 
 ### Methodology
 
