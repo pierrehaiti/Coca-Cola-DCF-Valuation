@@ -126,6 +126,111 @@ is necessary to evaluate creditworthiness.
 
 Historical Cash Flow Statement analysis.
 
+## 4. Historical Cash Flow Statement
+
+### Model Preview
+
+![Historical Cash Flow Statement](cash_flow_statement.png)
+
+### Methodology
+
+The historical cash flow statement was reconstructed
+using The Coca-Cola Company's FY2025 Form 10-K.
+
+Operating, investing and financing activities were
+analyzed across FY2023–FY2025.
+
+Cash reconciliation checks were implemented to ensure
+consistency between the cash flow statement and the
+balance sheet.
+
+### Key Financial Findings
+
+- Operating cash flow declined from $11.60bn in 2023
+  to $7.41bn in 2025.
+- Capital expenditures increased from $1.85bn to
+  $2.11bn over the same period.
+- Debt issuances and repayments were nearly balanced
+  in 2025, at $4.98bn and $4.97bn respectively.
+
+## 5. Historical Free Cash Flow Analysis
+
+### Model Preview
+
+![Free Cash Flow Analysis](free_cash_flow_analysis.png)
+
+Free cash flow was calculated as operating cash flow
+less capital expenditures.
+
+| Financial Metric | 2023A | 2024A | 2025A |
+|---|---:|---:|---:|
+| Free Cash Flow ($M) | 9,747 | 4,741 | 5,296 |
+| FCF Margin | 21.30% | 10.07% | 11.05% |
+| Net Debt / FCF | 3.35x | 7.11x | 6.65x |
+| Dividend Coverage | 1.23x | 0.57x | 0.60x |
+
+Reported free cash flow declined significantly
+despite improving accounting profitability.
+
+## 6. Adjusted Free Cash Flow Analysis
+
+### Model Preview
+
+![Adjusted Free Cash Flow](adjusted_fcf_analysis.png)
+
+### Normalization Methodology
+
+Two exceptional cash payments were identified
+in the company's financial disclosures:
+
+- FY2024: $6.041bn IRS tax litigation deposit.
+- FY2025: $6.069bn fairlife contingent consideration
+  payment.
+
+These specific payments were added back to reported
+free cash flow to assess underlying cash generation.
+
+| Financial Metric | 2023A | 2024A | 2025A |
+|---|---:|---:|---:|
+| Adjusted FCF ($M) | 9,747 | 10,782 | 11,365 |
+| Adjusted FCF Margin | 21.30% | 22.91% | 23.71% |
+| Net Debt / Adjusted FCF | 3.35x | 3.13x | 3.10x |
+| Adjusted Dividend Coverage | 1.23x | 1.29x | 1.29x |
+
+### DCM and Credit Perspective
+
+While reported free cash flow declined by approximately
+45.7% between 2023 and 2025, adjusted free cash flow
+increased by approximately 16.6%.
+
+Net Debt / Adjusted FCF improved from 3.35x to 3.10x,
+suggesting stronger underlying cash generation
+relative to financial indebtedness.
+
+However, exceptional payments remain actual cash
+outflows and must be considered when assessing
+liquidity and financing requirements.
+
+### Data Sources
+
+- Coca-Cola FY2025 Form 10-K.
+- FY2024 Earnings Release, page 30.
+- FY2025 Earnings Release, page 29.
+
+---
+
+## Next Phase: Financial Forecasting
+
+- Revenue growth assumptions
+- Operating margin projections
+- Tax rate assumptions
+- Capital expenditure forecasts
+- Net working capital projections
+- Unlevered free cash flow modeling
+
+Forecast period: FY2026–FY2030.
+
+
 ## Author
 Pierre Stéphan — Corporate Finance Student, SKEMA Business School.
 
