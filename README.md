@@ -230,6 +230,105 @@ liquidity and financing requirements.
 
 Forecast period: FY2026–FY2030.
 
+## 7. Financial Assumptions and Scenario Analysis
+
+### Historical Financial Drivers
+
+![Historical Drivers](historical_drivers.png)
+
+Historical financial drivers were linked directly
+to the historical financial statements to ensure
+consistency and automatic updates.
+
+### Forecast Methodology
+
+The financial forecast covers FY2026–FY2030.
+
+Assumptions were developed using:
+
+- Historical financial performance.
+- Management guidance published in February 2026.
+- Independent analyst estimates.
+
+### Revenue Growth Assumptions
+
+The 2026 base-case revenue growth estimate
+was calculated using the following assumptions:
+
+| Revenue Growth Component | 2026E |
+|---|---:|
+| Organic Revenue Growth | 4.50% |
+| Currency Impact | 1.00% |
+| Acquisitions & Divestitures | -4.00% |
+| Estimated Revenue Growth | 1.50% |
+
+### Dynamic Scenario Analysis
+
+Three scenarios were developed to assess
+different operating performance outcomes.
+
+| Financial Driver | Bear Case | Base Case | Bull Case |
+|---|---:|---:|---:|
+| 2026 Revenue Growth | 1.00% | 1.50% | 2.00% |
+| 2030 Revenue Growth | 2.50% | 3.50% | 5.00% |
+| 2026 EBIT Margin | 26.50% | 28.50% | 30.00% |
+| 2030 EBIT Margin | 27.50% | 30.00% | 32.00% |
+
+### Base Case
+
+![Base Case](assumptions_base_case.png)
+
+### Bear Case
+
+![Bear Case](assumptions_bear_case.png)
+
+### Bull Case
+
+![Bull Case](assumptions_bull_case.png)
+
+### Operating Assumptions
+
+- Tax rate: 20.9% in 2026 and 21% thereafter.
+- D&A: 2.2% of revenue.
+- 2026 CapEx: $2.2 billion.
+- CapEx from 2027: 4.4% of revenue.
+- Operating NWC: approximately -10.26% of revenue,
+  based on FY2025 historical intensity.
+
+### Excel Modeling Techniques
+
+The model incorporates:
+
+- Cross-sheet references.
+- Absolute and relative cell references.
+- Data Validation dropdown menus.
+- XLOOKUP formulas.
+- Dynamic scenario selection.
+- Financial modeling color conventions.
+
+A single scenario selector automatically updates
+revenue growth, EBIT margin and the 2026
+CapEx-to-revenue ratio.
+
+### Model Limitations
+
+Forecast assumptions are simplified analyst
+estimates and should not be interpreted as
+official company forecasts.
+
+Tax, D&A, CapEx and working capital assumptions
+are held consistent across scenarios, with
+2026 CapEx intensity adjusting to forecast revenue.
+
+This retrospective valuation exercise uses
+FY2025 financial information and management
+guidance available in February 2026.
+
+### Next Step
+
+Financial forecasting and unlevered free
+cash flow modeling.
+
 
 ## Author
 Pierre Stéphan — Corporate Finance Student, SKEMA Business School.
