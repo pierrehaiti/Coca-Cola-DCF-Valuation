@@ -329,8 +329,60 @@ guidance available in February 2026.
 Financial forecasting and unlevered free
 cash flow modeling.
 
+## 8. Financial Forecast and FCFF Modeling
+
+### Forecast Period: FY2026–FY2030
+
+The operating forecast is dynamically linked
+to the financial assumptions and scenario selector.
+
+### Base Case
+
+![Base Case Forecast](financial_forecast_base_case.png)
+
+### Bear Case
+
+![Bear Case Forecast](financial_forecast_bear_case.png)
+
+### Bull Case
+
+![Bull Case Forecast](financial_forecast_bull_case.png)
+
+### Valuation Methodology
+
+Unlevered Free Cash Flow (FCFF) is calculated as:
+
+FCFF = NOPAT + D&A - CapEx - Change in NWC
+
+### Base Case Financial Projections
+
+| USD millions | 2026E | 2030E |
+|---|---:|---:|
+| Revenue | 48,660 | 55,835 |
+| EBIT | 13,868 | 16,750 |
+| NOPAT | 10,970 | 13,233 |
+| FCFF | 9,914 | 12,198 |
+
+### Key Findings
+
+- Projected FCFF reaches $12.20bn in 2030.
+- FCFF margin increases from 20.37% to 21.85%.
+- Scenario selection dynamically updates the
+  operating forecast and projected cash flows.
+
+### Model Limitations
+
+This simplified operating forecast uses
+revenue-based projections for depreciation,
+capital expenditures and operating working capital.
+
+### Next Step
+
+Weighted Average Cost of Capital (WACC)
+and discounted cash flow valuation.
+
 
 ## Author
-Pierre Stéphan — Corporate Finance Student, SKEMA Business School.
+Pierre Yvenel STEPHAN — Corporate Finance Student, SKEMA Business School.
 
 This project is conducted for educational purposes.
