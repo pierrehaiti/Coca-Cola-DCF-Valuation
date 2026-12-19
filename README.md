@@ -408,6 +408,56 @@ the selected beta and other market assumptions.
 
 Discounted Cash Flow Valuation.
 
+## 10. Discounted Cash Flow Valuation
+
+### Base Case
+
+![Base Case DCF](dcf_base_case.png)
+
+### Bear Case
+
+![Bear Case DCF](dcf_bear_case.png)
+
+### Bull Case
+
+![Bull Case DCF](dcf_bull_case.png)
+
+### Valuation Summary
+
+| Metric | Base Case |
+|---|---:|
+| WACC | 5.37% |
+| Terminal Growth Rate | 2.00% |
+| Enterprise Value | $332.06bn |
+| Equity Value | $325.06bn |
+| Intrinsic Share Price | $75.56 |
+| Reference Market Price | $69.91 |
+| Implied Upside | 8.08% |
+
+### Scenario Analysis
+
+| Scenario | Intrinsic Share Price |
+|---|---:|
+| Bear Case | $64.16 |
+| Base Case | $75.56 |
+| Bull Case | $87.05 |
+
+### Valuation Limitations
+
+Terminal value represents approximately 85.74%
+of enterprise value, making the model highly
+sensitive to the discount rate and perpetual
+growth assumptions.
+
+Non-operating assets and minority interests
+are partly estimated using book values.
+
+This retrospective valuation is an independent
+educational exercise, not an investment recommendation.
+
+### Next Step
+
+WACC and terminal growth sensitivity analysis.
 
 ## Author
 Pierre Yvenel STEPHAN — Corporate Finance Student, SKEMA Business School.
