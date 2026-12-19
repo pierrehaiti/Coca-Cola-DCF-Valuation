@@ -1,5 +1,25 @@
 # The Coca-Cola Company — DCF Valuation
 
+## Executive Summary
+
+![Executive Summary](executive_summary.png)
+
+### Key Valuation Results
+
+| Metric | Base Case |
+|---|---:|
+| Enterprise Value | $332.06bn |
+| Equity Value | $325.06bn |
+| Intrinsic Share Price | $75.56 |
+| Reference Share Price | $69.91 |
+| Implied Upside | 8.08% |
+| WACC | 5.37% |
+| Terminal Growth Rate | 2.00% |
+
+### Excel Financial Model
+
+[Download the complete Excel model](Coca-Cola_DCF_Valuation.xlsx)
+
 ## Project Overview
 This independent financial modeling project aims to estimate the intrinsic value of The Coca-Cola Company (NYSE: KO) using a Discounted Cash Flow (DCF) methodology.
 
@@ -573,6 +593,20 @@ The refinancing analysis is an independent educational
 simulation based on historical market inputs. It does not
 represent an announced Coca-Cola bond issuance or a forecast
 of 2027 financing conditions.
+
+## Model Limitations
+
+- Retrospective valuation using information published after
+  the December 31, 2025 reference date.
+- High sensitivity to terminal value assumptions.
+- Book values used as proxies for certain non-operating assets.
+- Debt classified as held for sale excluded from gross debt.
+- IRS tax litigation exposure not separately modeled.
+- Hypothetical bond refinancing based on historical market inputs.
+- Scenario comparison values require refreshing after input changes.
+
+This project was developed independently for educational
+and professional portfolio purposes.
 
 ## Author
 Pierre Yvenel STEPHAN — Corporate Finance Student, SKEMA Business School.
