@@ -474,6 +474,105 @@ terminal growth rate of 2.00%.
 The analysis highlights the model's sensitivity
 to long-term valuation assumptions.
 
+## Corporate Credit & Debt Analysis
+
+Beyond equity valuation, this project incorporates a corporate
+credit analysis to assess Coca-Cola's financial leverage,
+debt servicing capacity and refinancing exposure.
+
+### 1. Historical Credit Metrics (2023–2025)
+
+The analysis evaluates leverage, interest coverage and
+adjusted free cash flow generation over three fiscal years.
+
+| Credit Metric | 2023A | 2024A | 2025A |
+|---|---:|---:|---:|
+| Gross Debt / EBITDA | 3.38x | 4.02x | 3.07x |
+| Net Debt / EBITDA | 2.63x | 3.04x | 2.38x |
+| EBITDA Interest Coverage | 8.15x | 6.68x | 8.96x |
+| Adjusted FCF / Gross Debt | 23.17% | 24.22% | 24.98% |
+
+![Historical Credit Metrics](historical_credit_metrics.png)
+
+**Key takeaway:** Coca-Cola's leverage and interest coverage
+ratios improved significantly in 2025 compared with 2024,
+primarily reflecting stronger reported operating earnings,
+despite an increase in absolute debt levels.
+
+### 2. Debt Maturity Schedule
+
+The debt maturity analysis identifies upcoming contractual
+debt repayments and potential refinancing requirements.
+
+![Debt Maturity Schedule](debt_maturity_schedule.png)
+
+![Debt Maturity Profile](debt_maturity_profile.png)
+
+- Total scheduled maturities (2026–2030): $17.48bn
+- Peak maturity year: 2027
+- Debt maturing in 2027: $4.82bn
+- Share of five-year maturities: 27.56%
+
+The maturity profile highlights 2027 as the largest
+potential refinancing window within the period analyzed.
+
+### 3. Hypothetical Bond Refinancing
+
+To illustrate a practical Debt Capital Markets application,
+the model simulates the refinancing of the 2027 debt
+maturities through a hypothetical bond issuance.
+
+| Refinancing Assumption | Value |
+|---|---:|
+| Bond Issuance Size | $4.817bn |
+| Bond Tenor | 10 years |
+| Risk-Free Rate | 4.18% |
+| Credit Spread | 65 bps |
+| Indicative Coupon Rate | 4.83% |
+| Annual Coupon Payment | $232.66m |
+
+![Bond Refinancing Analysis](refinancing_analysis.png)
+
+The simulation assumes full refinancing, issuance at par
+and no transaction fees, using historical benchmark rates.
+
+### 4. Refinancing Rate Sensitivity
+
+A sensitivity analysis measures how changes in borrowing
+rates affect the annual coupon cost of the new bond.
+
+![Refinancing Rate Sensitivity](refinancing_rate_sensitivity.png)
+
+| Scenario | Low Rate | Base Case | High Rate |
+|---|---:|---:|---:|
+| Rate Shock | -100 bps | 0 bps | +100 bps |
+| Coupon Rate | 3.83% | 4.83% | 5.83% |
+| Annual Coupon ($m) | 184.49 | 232.66 | 280.83 |
+| Change vs. Base ($m) | -48.17 | — | +48.17 |
+
+**Key takeaway:** A 100-basis-point increase in borrowing
+rates would increase the annual coupon cost by approximately
+$48.17 million relative to the base refinancing scenario.
+
+### 5. Credit & DCM Implications
+
+- Financial leverage and debt servicing capacity.
+- Debt maturity concentration and refinancing risk.
+- Benchmark rates and credit spread decomposition.
+- Hypothetical bond structuring and coupon estimation.
+- Interest rate sensitivity and funding cost exposure.
+
+### Sources & Limitations
+
+- Coca-Cola FY2025 Form 10-K.
+- Coca-Cola annual earnings releases.
+- Federal Reserve Economic Data (FRED).
+- Historical financial statements and model assumptions.
+
+The refinancing analysis is an independent educational
+simulation based on historical market inputs. It does not
+represent an announced Coca-Cola bond issuance or a forecast
+of 2027 financing conditions.
 
 ## Author
 Pierre Yvenel STEPHAN — Corporate Finance Student, SKEMA Business School.
