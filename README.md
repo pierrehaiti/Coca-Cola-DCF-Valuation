@@ -381,6 +381,33 @@ capital expenditures and operating working capital.
 Weighted Average Cost of Capital (WACC)
 and discounted cash flow valuation.
 
+## 9. Weighted Average Cost of Capital
+
+![WACC Calculation](wacc_calculation.png)
+
+| Financial Metric | Value |
+|---|---:|
+| Risk-Free Rate | 4.18% |
+| Equity Risk Premium | 4.23% |
+| Levered Beta | 0.33 |
+| Cost of Equity | 5.58% |
+| Pre-Tax Cost of Debt | 4.83% |
+| After-Tax Cost of Debt | 3.82% |
+| Equity Weight | 88.02% |
+| Debt Weight | 11.98% |
+| WACC | 5.37% |
+
+The WACC was estimated using the CAPM,
+a rating-based credit spread and market-based
+capital structure weights.
+
+The estimated discount rate is sensitive to
+the selected beta and other market assumptions.
+
+### Next Step
+
+Discounted Cash Flow Valuation.
+
 
 ## Author
 Pierre Yvenel STEPHAN — Corporate Finance Student, SKEMA Business School.
