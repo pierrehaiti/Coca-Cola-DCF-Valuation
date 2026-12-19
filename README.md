@@ -459,6 +459,22 @@ educational exercise, not an investment recommendation.
 
 WACC and terminal growth sensitivity analysis.
 
+## 11. Sensitivity Analysis
+
+![DCF Sensitivity Analysis](sensitivity_analysis.png)
+
+A two-variable sensitivity matrix was developed
+to assess the impact of WACC and perpetual growth
+assumptions on intrinsic share value.
+
+The base-case valuation is $75.56 per share,
+using a WACC of approximately 5.37% and a
+terminal growth rate of 2.00%.
+
+The analysis highlights the model's sensitivity
+to long-term valuation assumptions.
+
+
 ## Author
 Pierre Yvenel STEPHAN — Corporate Finance Student, SKEMA Business School.
 
